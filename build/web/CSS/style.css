@@ -1,0 +1,442 @@
+/* Global styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header styles */
+header {
+    background-color: #4285F4;
+    color: #fff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Add a slight shadow effect */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px; /* Increase the font size for the header */
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+}
+
+.profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* Make the profile image circular */
+    border: 2px solid #fff; /* Add a border around the profile image */
+    margin-right: 10px;
+}
+
+.profile a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Reset default anchor styles */
+a {
+    text-decoration: none;
+}
+
+.logout a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #099bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.logout a:hover {
+    background-color: #1156b3;
+}
+
+
+/* Main styles */
+main {
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+}
+
+.add-product {
+    flex: 1;
+    margin-right: 30px;
+}
+
+.right-section {
+    flex: 2;
+}
+
+.add-product label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.add-product input[type="text"],
+.add-product input[type="number"],
+.add-product textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.add-product textarea {
+    resize: vertical;
+}
+
+.add-product .buttons {
+    display: flex;
+}
+
+.add-product .buttons input[type="submit"],
+.add-product .buttons input[type="reset"] {
+    padding: 10px;
+    margin-right: 10px;
+    background-color: #4285F4;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.add-product .buttons input[type="reset"] {
+    background-color: #FF0000;
+}
+
+/* Search Product styles */
+.search-product {
+    margin-bottom: 30px;
+}
+
+.search-product label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.search-product input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.search-product button {
+    padding: 10px;
+    background-color: #4285F4;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Product List styles */
+.product-list {
+    margin-bottom: 30px;
+}
+
+.product {
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.product h3 {
+    margin: 0;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.product p {
+    margin: 5px 0;
+}
+.product .buttons {
+    display: flex;
+}
+
+/* Style for the "Update" button */
+.product .buttons button.update-button {
+    padding: 8px 12px;
+    background-color: #4285F4;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+/* Style for the "Delete" button */
+.product .buttons button.delete-button {
+    padding: 8px 12px;
+    background-color: #FF0000;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Apply styles to the button */
+.buttons button {
+    background-color: red;
+    color: white;
+    padding: 8px 10px;
+    border: none;
+    border-radius: 3px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Add hover effect */
+.buttons button:hover {
+    background-color: #ff4444; 
+}
+
+/* Add Purchase styles */
+.add-purchase {
+    flex: 1;
+    margin-right: 30px;
+}
+
+.add-purchase label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.add-purchase input[type="date"],
+.add-purchase input[type="text"],
+.add-purchase input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.add-purchase .buttons input[type="submit"],
+.add-purchase .buttons input[type="reset"] {
+    padding: 10px;
+    margin-right: 10px;
+    background-color: #4285F4;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.add-purchase .buttons input[type="reset"] {
+    background-color: #FF0000;
+}
+
+/* Search Purchase styles */
+.search-purchase {
+    margin-bottom: 30px;
+}
+
+.search-purchase label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.search-purchase input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.search-purchase button {
+    padding: 10px;
+    background-color: #4285F4;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Purchase List styles */
+.purchase-list {
+    margin-bottom: 30px;
+}
+
+.purchase {
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.purchase h3 {
+    margin: 0;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.purchase p {
+    margin: 5px 0;
+}
+
+.user p {
+    margin: 5px 0;
+}
+
+.purchase .buttons {
+    display: flex;
+}
+
+/* Style for the "Update" button */
+.purchase .buttons button.update-button {
+    padding: 8px 12px;
+    background-color: #4285F4;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+/* Style for the "Delete" button */
+.purchase .buttons button.delete-button {
+    padding: 8px 12px;
+    background-color: #FF0000;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+/*Dashboard CSS*/
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f3f3f3;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.option {
+    width: 250px;
+    margin: 10px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+    text-decoration: none;
+    color: #333;
+}
+
+.option:hover {
+    transform: scale(1.05);
+}
+
+.option h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.option p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.option img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+
+/* Purchase Report styles */
+
+.purchase-report {
+    margin: 20px;
+}
+
+.purchase-report h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #4285F4;
+}
+
+.purchase-report table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.purchase-report th,
+.purchase-report td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+.purchase-report th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.purchase-report tr:hover {
+    background-color: #f9f9f9;
+}
+
+.purchase-report td {
+    font-size: 16px;
+}
+
+.purchase-report tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.purchase-report tbody tr:last-child {
+    border-bottom: none;
+}
+
+.purchase-report thead {
+    border-bottom: 2px solid #ccc;
+}
+
+.purchase-report tfoot td {
+    font-weight: bold;
+}
+
+.purchase-report tfoot tr:last-child {
+    background-color: #f2f2f2;
+}

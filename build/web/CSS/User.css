@@ -1,0 +1,188 @@
+/* Global styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header styles */
+header {
+    background-color: #4285F4;
+    color: #fff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Add a slight shadow effect */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px; /* Increase the font size for the header */
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+}
+
+.profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* Make the profile image circular */
+    border: 2px solid #fff; /* Add a border around the profile image */
+    margin-right: 10px;
+}
+
+.profile a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Reset default anchor styles */
+a {
+    text-decoration: none;
+}
+
+.logout a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #099bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.logout a:hover {
+    background-color: #1156b3;
+}
+
+/* Main styles */
+main {
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+}
+
+.right-section {
+    flex: 2;
+}
+
+/* Add User styles */
+.add-user {
+    flex: 1;
+    margin-right: 30px;
+}
+
+.add-user label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.add-user input[type="date"],
+.add-user input[type="text"],
+.add-user input[type="password"],
+.add-user input[type="email"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.add-user .buttons input[type="submit"],
+.add-user .buttons input[type="reset"] {
+    padding: 10px;
+    margin-right: 10px;
+    background-color: #4285F4;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.add-user .buttons input[type="reset"] {
+    background-color: #FF0000;
+}
+
+/* Search User styles */
+.search-user {
+    margin-bottom: 30px;
+}
+
+.search-user label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.search-user input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.search-user button {
+    padding: 10px;
+    background-color: #4285F4;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* User List styles */
+.user-list {
+    margin-bottom: 30px;
+}
+
+.user {
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.user h3 {
+    margin: 0;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.user p {
+    margin: 5px 0;
+}
+
+.user .buttons {
+    display: flex;
+}
+
+/* Style for the "Update" button */
+.user .buttons button.update-button {
+    padding: 8px 12px;
+    background-color: #4285F4;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+/* Style for the "Delete" button */
+.user .buttons button.delete-button {
+    padding: 8px 12px;
+    background-color: #FF0000;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
